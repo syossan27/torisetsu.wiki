@@ -1,6 +1,6 @@
 This option can be used to select the self-made templates.
 
-## Make Template
+## Usage
 
 Create a sample template as an example.
 Creating location is `~/.torisetsu/`
